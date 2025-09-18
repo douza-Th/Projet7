@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tech School</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body>
+    <header class="bg-white dark:bg-gray-900">
+      <div class="mx-auto max-w-screen-xl px-4 sm:px-6 lg:px-8">
+        <div class="flex h-16 items-center justify-between">
+          <div class="flex-1 md:flex md:items-center md:gap-12">
+            <a class="block text-teal-600 dark:text-teal-300" href="#">
+              <span class="sr-only">Home</span>
+             <img src="images/logo.png" alt="" width="90px" height="90px">
+            </a>
+          </div>
+
+          <div class="md:flex md:items-center md:gap-12">
+            <nav aria-label="Global" class="hidden md:block">
+              <ul class="flex items-center gap-6 text-sm">
+                <li>
+                  <a
+                    class="text-gray-500 transition hover:text-gray-500/75 dark:text-white dark:hover:text-white/75"
+                    href="#accueil"
+                  >
+                    Accueil
+                  </a>
+                </li>
+
+                <li>
+                  <a
+                    class="text-gray-500 transition hover:text-gray-500/75 dark:text-white dark:hover:text-white/75"
+                    href="Apropos"
+                  >
+                    A propos
+                  </a>
+                </li>
+
+                <li>
+                  <a
+                    class="text-gray-500 transition hover:text-gray-500/75 dark:text-white dark:hover:text-white/75"
+                    href="formations.html"
+                  >
+                    Formations
+                  </a>
+                </li>
+                <li>
+                  <a
+                    class="text-gray-500 transition hover:text-gray-500/75 dark:text-white dark:hover:text-white/75"
+                    href="contact.html"
+                  >
+                    Contact
+                  </a>
+                </li>
+              </ul>
+            </nav>
+
+            <div class="relative hidden md:block">
+              <button
+                type="button"
+                class="overflow-hidden rounded-full border border-gray-300 shadow-inner dark:border-gray-600"
+              >
+                <img
+                  src="data:image/jpeg;base64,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"
+                  alt=""
+                  class="size-10 object-cover"
+                />
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+    <main>
+        <div class="imagefnd">
+             <h1>Bienvenue à <span class="format">Tech School</span></h1>
+        </div>
+        <section id="form">
+          <h2>Rejoignez-nous</h2>
+          <p>Veuillez-vous inscrire ou vous connectez via ce formulaire</p>
+          <form action="contact.html">
+            <div class="account" >
+            <div class="container">
+              <h3 id="formTitle">Connexion</h3>
+              <div id="errorBox" class="error"></div>
+              <input type="text" id="username" placeholder="Nom d'utilisateur">
+              <input type="password" id="password" placeholder="Mot de passe">
+              <input type="password" id="confirmPassword" placeholder="Confirmer le mot de passe">
+              <button onclick="handleAction()">Se connecter</button>
+              <div class="switch" onclick="toggleForm()">Pas de compte ? Inscrivez-vous</div>
+
+
+            </div>
+          </div>
+          </form>
+        </section>
+    </main>
+    
+
+    <script src="script.js"></script>
+
+    <footer>
+      <h6>©2025</h6>
+    </footer>
+  </body>
+</html>
